@@ -1,1 +1,3 @@
-Welcome to the StopMotionHelper wiki!
+# Navigation
+
+Refer to the right sidebar to find your way
