@@ -3,7 +3,7 @@
 > [!WARNING]
 > Due to the volatile nature of the beta, the following content is subject to deprecation.
 
-The Stop Motion Helper Beta adds multiple scripts to make it easier to animate in Stop Motion Helpre
+The Stop Motion Helper Beta adds multiple scripts to make it easier to animate in Stop Motion Helper
 
 ## `sync_rgm_to_smh`
 
