@@ -1,5 +1,8 @@
 # Grouped Body Modifiers
 
+> [!WARNING]
+> Due to the volatile nature of the beta, the following content is subject to deprecation.
+
 This version contains modifiers for animating a group of physical bones (grouped bone timelines or GBTs). The list is as follows
 
 - **Lower Body**: Animate lower body parts, including the root bone
@@ -25,7 +28,9 @@ To animate with these modifiers, do the following:
 To "export" your animation onto the original `Physical Bone` modifier for others to use, open the properties menu again, and then:
 
 1. Add a timeline and check the `Physical Bone` modifier, along with other modifiers that you've worked with
-2. Record at each keyframe on the timeline ([using a macro](https://steamcommunity.com/sharedfiles/filedetails/?id=3532714734) can make this easy)
+2. Set `smh_enablephysbake 1`
+3. Record at each keyframe on the timeline ([using a macro](https://steamcommunity.com/sharedfiles/filedetails/?id=3532714734) can make this easy). Alternatively, you can use the Physics Recorder.
+4. Set `smh_enablephysbake 0`
 
 To clean up your keyframes from the custom modifiers after baking,
 
