@@ -6,7 +6,7 @@
 This version contains modifiers for animating a group of physical bones (grouped bone timelines or GBTs). The list is as follows
 
 - **Lower Body**: Animate lower body parts, including the root bone
-- **Upper Body**: Aniamte upper body parts, excluding the root bone
+- **Upper Body**: Animate upper body parts, excluding the root bone
 - **Root Physics**: Animate root bones only.
 - **Child Physics**: Animate child bones of root bones only, excluding the root bone
 - **(Body Template)**: A modifier meant to be implemented by another modifier. The custom modifiers above all derive this modifier)
@@ -34,7 +34,7 @@ To "export" your animation onto the original `Physical Bone` modifier for others
 
 To clean up your keyframes from the custom modifiers after baking,
 
-1. Add a timeline and set it to all the modifiers you've used
+1. Add a timeline and set it to all the body modifiers you've used
 2. Remove each keyframe
 
 ### Physics Bones
@@ -43,7 +43,7 @@ Animating with these modifiers comes with some inconsistencies with physical bon
 
 - Use [Ragdoll Unstretch](https://steamcommunity.com/sharedfiles/filedetails/?id=2587143550) on the ragdoll
 - Use Ragdoll Mover's `Reset +Children Position` option
-- [Use this script](https://gist.github.com/vlazed/117fdf704c91c48a0bda31b56a8788f6), which combines the Ragdoll Mover and Ragdoll Unstretch fixes into a concommand which you can bind to any key
+- Set `smh_unstretch_sync 1`. See [this page](https://github.com/PEAK-Incompetence/StopMotionHelper/wiki/vlazed-Scripts#sh_smh_unstretch) for more info.
 
 ### Model compatibility
 
