@@ -30,7 +30,7 @@ Set it to `1` to enable and `0` to disable. If enabled, first select an entity w
 ### Notes
 - (4/20/2026) This script comes with the `SMHEntitySyncFactory` method, which is global. I might make this a separate thing, but I'll keep it in this script for now
 
-## sh_smh_unstretch
+## `sh_smh_unstretch`
 
 ### Usage
 
