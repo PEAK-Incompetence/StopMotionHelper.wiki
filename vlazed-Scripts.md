@@ -34,13 +34,15 @@ Set it to `1` to enable and `0` to disable. If enabled, first select an entity w
 
 ### Usage
 
-Adds `vlazed_unstretch_picker`, which unstretches the entity that you're looking at. If you have the following addons, then you can use their respective commands or variables:
+Adds `smh_unstretch_picker`, which unstretches the entity that you're looking at. If you have the following addons, then you can use their respective commands or variables:
 
-- Ragdoll Mover: Use `vlazed_unstretch_rgm` to unstretch the selected Ragdoll Mover entity
-- Stop Motion Helper: Use `vlazed_unstretch_smh` to unstretch the selected SMH entity. You can also use `vlazed_unstretch_smh_sync 1` to unstretch an entity on frame change
+- Ragdoll Mover: Use `smh_unstretch_rgm` to unstretch the selected Ragdoll Mover entity
+- Stop Motion Helper: Use `smh_unstretch_smh` to unstretch the selected SMH entity. You can also use `smh_unstretch_smh_sync 1` to unstretch an entity on frame change
 - Ragdoll Unstretch: If [Ragdoll Unstretch tool](https://steamcommunity.com/sharedfiles/filedetails/?id=2587143550) is installed, then you can set `vlazed_unstretch_dopeak 1` to use its unstretching method
 
 ### Notes
 
-- This addon is best used when a ragdoll's stretch flag is set to false. This is a symptom of physics objects when their translational component is offset from its parent physics object. 
+- (6/26/2026) This currently does not unstretch "proportion-trick"playermodels correctly. 
+- If you are smoothing an animation, set `smh_unstretch_smh_sync 0`. Failing to do so will produce the wrong result.
+- This is best used when a ragdoll's stretch flag is set to false. This is a symptom of physics objects when their translational component is offset from its parent physics object. 
 - By default, this does not affect entities that have the stretch flag set. To truly unstretch a ragdoll, you need to have the Ragdoll Unstretch tool and set `vlazed_unstretch_dopeak 1`
