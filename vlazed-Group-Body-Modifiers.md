@@ -100,4 +100,4 @@ Individual bone timelines (IBTs) enables an animator to manipulate one or a set 
 
 To overcome this limitation, this solution instead exploits the knowledge that `Physical Bones` record all physical bone transforms and provides modifiers that only record a subset of all physical bones. The `Root Physics` and `Child Physics` modifier pair allows the animation to occur wholly in Stop Motion Helper, without reliance on external tools. The `Lower Body` and `Upper Body` modifier pair is based on a heuristic which assumes that actions on the lower body (e.g. walking) and actions on the upper body (head movements, arm poses, etc.) differ. 
 
-These lack the features of true IBTs, where one can manipulate a single bone at a time. This can be achievable theoretically, but it is intractable to achieve this in SMH 4.0's UI without sacrificing ease of use. However, this al
+These lack the features of true IBTs, where one can manipulate a single bone at a time. This can be achievable theoretically, but it is intractable to achieve this in SMH 4.0's UI without sacrificing ease of use. 
