@@ -22,6 +22,7 @@ Adds convar `sync_rgm_to_smh`. and `sync_rgm_to_smh_locks` Set it to 1 to enable
 ### Usage
 Adds the following convars:
 - `sync_smh_to_facepose`,
+- `sync_smh_to_facepose_remap`,
 - `sync_smh_to_eyepose`, and
 - `sync_smh_to_fingerpose`.
 
@@ -29,6 +30,7 @@ Set it to `1` to enable and `0` to disable. If enabled, first select an entity w
 
 ### Notes
 - (4/20/2026) This script comes with the `SMHEntitySyncFactory` method, which is global. I might make this a separate thing, but I'll keep it in this script for now
+- Use `sync_smh_to_facepose_remap 1` if you have the default faceposer. Otherwise, set it to 0 for custom faceposers
 
 ## `sh_smh_unstretch`
 
