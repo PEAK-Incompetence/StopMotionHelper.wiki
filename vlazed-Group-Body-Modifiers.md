@@ -11,7 +11,9 @@ This version contains modifiers for animating a group of physical bones (grouped
 - **Child Physics**: Animate child bones of root bones only, excluding the root bone
 - **(Body Template)**: A modifier meant to be implemented by another modifier. The custom modifiers above all derive this modifier)
 
-These differ from the `Physical Bones` modifier in that it does not record the transforms of **all** physics bones. Instead, it records the transforms of a **group** of physics bones. This allows animation
+These differ from the `Physical Bones` modifier in that it does not record the transforms of **all** physics bones. Instead, it records the transforms of a **group** of physics bones, and stores their keyframes within that group. 
+
+This feature achieves separation of an animation between different parts of a character's body. For example, the lower body can be responsible for moving a character in a walk cycle, while the upper body could be used for other actions. 
 
 ## Usage
 
