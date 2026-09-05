@@ -115,7 +115,7 @@ After subscribing this addon, you may have noticed a change in `gm_save` behavio
 
 We can make use of this behavior and `smh_packentity 1` (the ability to store keyframe data directly into entities) to pack animations directly into a GMod save. Loading into the GMod save will load the keyframe data.
 
-With `smh_packentity 1`, the [gotchas from the previous section] do not apply here; you do not need an animation file. Instead, you use the "Pack" button and `gm_save` (or the save button in the spawnmenu) to save your animations directly in a GMod save.
+With `smh_packentity 1`, the [gotchas from the previous section](https://github.com/PEAK-Incompetence/StopMotionHelper/wiki/Packing#gotchas) do not apply here; you do not need an animation file. Instead, you use the "Pack" button and `gm_save` (or the save button in the spawnmenu) to save your animations directly in a GMod save.
 
 An important tradeoff to consider is the file size limit. The GMod save system internally uses the duplicator system, so for safety, we impose a limit of ~2 MB worth of animation data for a GMod save. This makes `smh_packentity 1` impractical for GMod saving and loading. 
 
