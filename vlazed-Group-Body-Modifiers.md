@@ -24,8 +24,17 @@ To animate with these modifiers, do the following:
 1. Open the properties menu
 2. Add new timelines for the modifiers that you want to work with
 3. Check the specified modifier for each timeline (for instance, Timeline 2 will contain `Lower Body`, and TImeline 3 will contain `Upper Body`)
-4. Optionally, disable the `Physical Bone` modifier in any timeline
-5. Optionally, make a new timeline preset for convenience
+4. Disable the `Physical Bone` modifier in any timeline.
+5. Optionally, make a new timeline preset for convenience (lower_upper; root_child)
+6. Set `smh_unstretch_sync 1` 
+
+> [!TIP]
+> If you are working with stretched ragdolls and [Ragdoll Unstretch](https://steamcommunity.com/sharedfiles/filedetails/?id=2587143550) is installed, set `smh_unstretch_dopeak 1`. If working with resized ragdolls from Ragdoll Resizer, it is optional to use `smh_unstretch_dopeak`
+
+Here are the following timeline combinations that use the body modifiers:
+
+1. Upper Body and Lower Body: The lower and upper bodies have separate actions (e.g. walking on the bottom, shooting and aiming at the top)
+2. Root Physics and Child Physics: The root moves, while the limbs do its own thing.
 
 To "export" your animation onto the original `Physical Bone` modifier for others to use, open the properties menu again, and then:
 
