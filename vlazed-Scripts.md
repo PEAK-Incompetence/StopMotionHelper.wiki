@@ -44,7 +44,8 @@ Adds `smh_unstretch_picker`, which unstretches the entity that you're looking at
 
 ### Notes
 
-- (6/26/2026) This currently does not unstretch "proportion-trick"playermodels correctly. 
-- If you are smoothing an animation, set `smh_unstretch_sync 0`. Failing to do so will produce the wrong result.
+- ~~(6/26/2026) This currently does not unstretch "proportion-trick"playermodels correctly.~~ (10/7/2026) Proportion trick playermodels are supported for unstretching!
+- Ragdolls from Ragdoll Resizer are supported!
+- ~~If you are smoothing an animation, set `smh_unstretch_sync 0`. Failing to do so will produce the wrong result.~~ It is safe to smooth an animation with `smh_unstretch_sync 1`; it will automatically disable itself during a smoothing (and playback) operation
 - This is best used when a ragdoll's stretch flag is set to false. This is a symptom of physics objects when their translational component is offset from its parent physics object. 
 - By default, this does not *properly* affect entities that have the stretch flag set. To truly unstretch a ragdoll, you need to have the Ragdoll Unstretch tool and set `smh_unstretch_dopeak 1`
