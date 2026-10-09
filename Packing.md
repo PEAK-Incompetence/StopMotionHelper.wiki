@@ -1,6 +1,8 @@
-## Video Tutorial
+# Video Tutorial
 
-## Text Tutorial
+# Text Tutorial
+
+## Intro
 
 Packing is a new feature for SMH that stores animations into all entities in a scene. The goals of SMH's packing system are
 
