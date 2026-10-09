@@ -1,3 +1,9 @@
+# Video Tutorial
+
+# Text Tutorial
+
+## Intro
+
 GMod's systems, physics simulation, NPC logic, even some rendering, inherently runs single-threaded on your CPU. Stop Motion Helper tries to optimize playback as much as possible ([see this thread](https://github.com/PEAK-Incompetence/StopMotionHelper/issues/17)). Nonetheless, playback performance is always limited by the bottleneck that is GMod. Regardless, if you render an animation to frames or use software to record a video out of the playback, you will playback an animation to preview how it all looks, and playback lag can be inconvenient in your animation process. This article will explain some ways to help increase playback performance. 
 
 This article contains the following sections
