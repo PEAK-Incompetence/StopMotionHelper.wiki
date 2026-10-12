@@ -15,6 +15,10 @@ These differ from the `Physical Bones` modifier in that it does not record the t
 
 This feature achieves separation of an animation between different parts of a character's body. For example, the lower body can be responsible for moving a character in a walk cycle, while the upper body could be used for other actions. 
 
+## Video Tutorial
+
+[![Watch the video here](https://img.youtube.com/vi/_eewZibfWYE/0.jpg)](https://www.youtube.com/watch?v=/_eewZibfWYE)
+
 ## Usage
 
 ### Animation
